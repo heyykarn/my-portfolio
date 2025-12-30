@@ -1,0 +1,123 @@
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #222;
+  top: 0;
+  position: sticky;
+  width: 100%;
+  
+}
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 4rem;
+    margin: 0px;
+    padding: 10px;
+    
+
+}
+* {
+    margin: 0;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+}
+.logo
+{
+    color: #fff;
+}
+nav ul li a:hover {
+    color: #f39c12;
+}
+#sym {
+    text-align: center;
+    font-size: 250px;
+    color: rgb(92, 126, 126);
+}
+#deg {
+    text-align: center;
+}
+#intro1 {
+    text-align: center;
+    gap: 4rem;
+    font-size:20px ;
+    color: rgb(120, 60, 120);
+}
+.aboutus {
+    text-align: center;
+    color: rgb(120, 60, 120);
+}
+.img {
+   display: flex;
+   justify-content: space-between;
+   gap: 9rem;
+}
+.imgcol2 {
+    text-align: center;
+}
+#heading {
+    color: rgb(120,60,120);
+}
+.contintro {
+    color: rgb(120, 60, 120);
+}
+#button {
+  background-color: #fff;
+  display: block;
+  margin: 20px auto;
+    width: 150px;
+    font-size: 30px;
+    color: #7a4c76;
+    border: 3px solid;
+    border-radius: 9px;
+   
+}
+input,textarea {
+    border: 2px solid;
+    border-radius: 5px;
+    color: rgb(120, 60, 120);
+}
+pre{
+    color: rgb(120, 60, 120);
+}
+#formtext {
+    color: rgb(120, 60, 120);
+    font-size: 20px;
+    margin: 20px;
+}
+.contintro {
+    margin: 20px;
+}
+#conthead {
+    text-align: center;
+}
+html {
+    scroll-behavior: smooth;
+}
+#githead {
+    text-align: center;
+    color: rgb(120, 60, 120);
+}
+#gitinfo {
+    color: rgb(120, 60, 120);
+    margin: 20px;
+}
+.gitimg {
+    display: flex;
+    justify-content: center;
+    border: 2px solid;
+    border-radius: 5px;
+    margin: 10px;
+}
+.moreabout {
+    color: rgb(120, 60, 120);
+}
+footer{
+    text-align: center;
+    color: #7a4c76;
+    
+}
